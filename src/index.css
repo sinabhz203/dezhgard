@@ -1,4 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: "Vazirmatn", Tahoma, sans-serif;
+  --color-ink: #111c30;
+  --color-muted: #4d5d72;
+  --color-line: #e0e7ef;
+  --color-surface: #f5f7fb;
+  --color-brand: #174ddc;
+  --color-night: #0b1525;
+}
 
 @layer base {
   html {
@@ -6,8 +17,16 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
+  body {
+    @apply bg-white font-sans text-ink;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
-    outline: 2px solid currentColor;
+    outline: 2px solid #2681ff;
     outline-offset: 2px;
   }
 
