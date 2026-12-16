@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Shop security, surveillance, and smart building equipment, compare products, manage orders, and request wholesale cooperation from a professional Persian RTL store.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
